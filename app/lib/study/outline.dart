@@ -40,8 +40,8 @@ class _outlineState extends State<outline> {
   Widget build(BuildContext context) {
     return Scaffold(
         appBar: AppBar(
-          title: Text("C Course Outline"),
-          backgroundColor: Color.fromARGB(215, 246, 125, 117),
+          title: const Text("C Course Outline"),
+          backgroundColor: const Color.fromARGB(215, 246, 125, 117),
         ),
         body: ListView.builder(
           itemCount: topics.length,
@@ -52,7 +52,7 @@ class _outlineState extends State<outline> {
               children: [
                 Container(
                   height: 80,
-                  margin: EdgeInsets.only(bottom: 20),
+                  margin: const EdgeInsets.only(bottom: 20),
                   child: Container(
                     decoration: BoxDecoration(
                       borderRadius: BorderRadius.circular(20),
@@ -67,7 +67,7 @@ class _outlineState extends State<outline> {
                             width: 100,
                           ),
                         ),
-                        Container(
+                        SizedBox(
                           width: MediaQuery.of(context).size.width * 0.7 - 12,
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
@@ -81,7 +81,7 @@ class _outlineState extends State<outline> {
                     ),
                   ),
                 ),
-                Divider()
+                const Divider()
               ],
             );
           },

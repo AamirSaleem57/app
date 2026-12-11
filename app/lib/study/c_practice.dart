@@ -38,8 +38,8 @@ class _c_practiceState extends State<c_practice> {
   Widget build(BuildContext context) {
     return Scaffold(
         appBar: AppBar(
-          title: Text("C Pactice Questions "),
-          backgroundColor: Color.fromARGB(215, 246, 125, 117),
+          title: const Text("C Pactice Questions "),
+          backgroundColor: const Color.fromARGB(215, 246, 125, 117),
         ),
         body: ListView.builder(
           itemCount: allQues.length,
@@ -49,7 +49,7 @@ class _c_practiceState extends State<c_practice> {
               children: [
                 Container(
                   height: 110,
-                  margin: EdgeInsets.only(bottom: 20),
+                  margin: const EdgeInsets.only(bottom: 20),
                   child: Container(
                     decoration: BoxDecoration(
                       borderRadius: BorderRadius.circular(20),
@@ -64,20 +64,17 @@ class _c_practiceState extends State<c_practice> {
                             width: 100,
                           ),
                         ),
-                        Container(
+                        SizedBox(
                           width: MediaQuery.of(context).size.width * 0.69 - 9,
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             mainAxisAlignment: MainAxisAlignment.center,
                             children: [
-                              SizedBox(
+                              const SizedBox(
                                 height: 10,
                               ),
                               Text(
-                                "Q:" +
-                                    (index + 1).toString() +
-                                    "-" +
-                                    allQues[index]['question'],
+                                "Q:${index + 1}-" + allQues[index]['question'],
                                 maxLines: 3,
                               ),
                               GestureDetector(
@@ -105,15 +102,16 @@ class _c_practiceState extends State<c_practice> {
                                   child: Container(
                                     height: 40,
                                     width: 80,
-                                    margin: EdgeInsets.only(right: 10),
+                                    margin: const EdgeInsets.only(right: 10),
                                     decoration: BoxDecoration(
-                                      color: Color.fromARGB(215, 246, 125, 117),
+                                      color: const Color.fromARGB(
+                                          215, 246, 125, 117),
                                       border: Border.all(
-                                          color: Color.fromARGB(
+                                          color: const Color.fromARGB(
                                               215, 246, 125, 117)),
                                       borderRadius: BorderRadius.circular(30),
                                     ),
-                                    child: Center(
+                                    child: const Center(
                                       child: Text("Solution"),
                                     ),
                                   ),
@@ -126,7 +124,7 @@ class _c_practiceState extends State<c_practice> {
                     ),
                   ),
                 ),
-                Divider()
+                const Divider()
               ],
             );
           },

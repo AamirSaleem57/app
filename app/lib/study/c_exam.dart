@@ -45,15 +45,15 @@ class _c_examState extends State<c_exam> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text("Exam in C" + widget.E_id.toString()),
-        backgroundColor: Color.fromARGB(215, 246, 125, 117),
+        title: Text("Exam in C${widget.E_id}"),
+        backgroundColor: const Color.fromARGB(215, 246, 125, 117),
       ),
       body: Padding(
-        padding: EdgeInsets.symmetric(horizontal: 20, vertical: 20),
+        padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 20),
         child: SingleChildScrollView(
           child: Column(
             children: [
-              SizedBox(
+              const SizedBox(
                 height: 15,
               ),
               Row(
@@ -68,16 +68,16 @@ class _c_examState extends State<c_exam> {
                     child: Container(
                       height: 40,
                       width: 80,
-                      margin: EdgeInsets.only(right: 10),
+                      margin: const EdgeInsets.only(right: 10),
                       decoration: BoxDecoration(
                         color: a == 0
-                            ? Color.fromARGB(215, 246, 125, 117)
+                            ? const Color.fromARGB(215, 246, 125, 117)
                             : Colors.white,
                         border: Border.all(
-                            color: Color.fromARGB(215, 246, 125, 117)),
+                            color: const Color.fromARGB(215, 246, 125, 117)),
                         borderRadius: BorderRadius.circular(30),
                       ),
-                      child: Center(
+                      child: const Center(
                         child: Text("Short"),
                       ),
                     ),
@@ -91,30 +91,30 @@ class _c_examState extends State<c_exam> {
                     child: Container(
                       height: 40,
                       width: 80,
-                      margin: EdgeInsets.only(right: 10),
+                      margin: const EdgeInsets.only(right: 10),
                       decoration: BoxDecoration(
                         color: a == 1
-                            ? Color.fromARGB(215, 246, 125, 117)
+                            ? const Color.fromARGB(215, 246, 125, 117)
                             : Colors.white,
                         border: Border.all(
-                            color: Color.fromARGB(215, 246, 125, 117)),
+                            color: const Color.fromARGB(215, 246, 125, 117)),
                         borderRadius: BorderRadius.circular(30),
                       ),
-                      child: Center(
+                      child: const Center(
                         child: Text("Long"),
                       ),
                     ),
                   ),
                 ],
               ),
-              SizedBox(
+              const SizedBox(
                 height: 15,
               ),
               a == 0
                   ? ListView.builder(
                       itemCount: Exam_Q.length,
                       shrinkWrap: true,
-                      physics: NeverScrollableScrollPhysics(),
+                      physics: const NeverScrollableScrollPhysics(),
                       itemBuilder: (context, index) => Exam_Q[index]['type'] ==
                               '1'
                           ? Column(children: [
@@ -123,11 +123,10 @@ class _c_examState extends State<c_exam> {
                                     MainAxisAlignment.spaceBetween,
                                 children: [
                                   Container(
-                                    margin: EdgeInsets.only(bottom: 10),
+                                    margin: const EdgeInsets.only(bottom: 10),
                                     width:
                                         MediaQuery.of(context).size.width - 140,
-                                    child: Text((index + 1).toString() +
-                                        " " +
+                                    child: Text("${index + 1} " +
                                         Exam_Q[index]['question']),
                                   ),
                                   GestureDetector(
@@ -135,7 +134,7 @@ class _c_examState extends State<c_exam> {
                                       showModalBottomSheet<void>(
                                         context: context,
                                         builder: (BuildContext context) {
-                                          return Container(
+                                          return SizedBox(
                                             width: MediaQuery.of(context)
                                                 .size
                                                 .width,
@@ -162,16 +161,17 @@ class _c_examState extends State<c_exam> {
                                       child: Container(
                                         height: 40,
                                         width: 80,
-                                        margin: EdgeInsets.only(right: 10),
+                                        margin:
+                                            const EdgeInsets.only(right: 10),
                                         decoration: BoxDecoration(
                                           // color: Color.fromARGB(215, 246, 125, 117),
                                           border: Border.all(
-                                              color: Color.fromARGB(
+                                              color: const Color.fromARGB(
                                                   215, 246, 125, 117)),
                                           borderRadius:
                                               BorderRadius.circular(30),
                                         ),
-                                        child: Center(
+                                        child: const Center(
                                           child: Text("Solution"),
                                         ),
                                       ),
@@ -179,20 +179,20 @@ class _c_examState extends State<c_exam> {
                                   )
                                 ],
                               ),
-                              Divider(),
-                              SizedBox(
+                              const Divider(),
+                              const SizedBox(
                                 height: 10,
                               ),
                             ])
                           : Container())
                   : Container(),
-              SizedBox(
+              const SizedBox(
                 height: 20,
               ),
               a == 1
                   ? ListView.builder(
                       shrinkWrap: true,
-                      physics: NeverScrollableScrollPhysics(),
+                      physics: const NeverScrollableScrollPhysics(),
                       itemCount: Exam_Q.length,
                       itemBuilder: (context, index) => Exam_Q[index]['type'] ==
                               '2'
@@ -203,20 +203,18 @@ class _c_examState extends State<c_exam> {
                                       MainAxisAlignment.spaceBetween,
                                   children: [
                                     Container(
-                                      margin: EdgeInsets.only(bottom: 10),
+                                      margin: const EdgeInsets.only(bottom: 10),
                                       width: MediaQuery.of(context).size.width -
                                           140,
-                                      child: Text(
-                                          ((index + 1) - count).toString() +
-                                              " " +
-                                              Exam_Q[index]['question']),
+                                      child: Text("${(index + 1) - count} " +
+                                          Exam_Q[index]['question']),
                                     ),
                                     GestureDetector(
                                       onTap: () {
                                         showModalBottomSheet<void>(
                                           context: context,
                                           builder: (BuildContext context) {
-                                            return Container(
+                                            return SizedBox(
                                               width: MediaQuery.of(context)
                                                   .size
                                                   .width,
@@ -244,16 +242,17 @@ class _c_examState extends State<c_exam> {
                                         child: Container(
                                           height: 40,
                                           width: 80,
-                                          margin: EdgeInsets.only(right: 10),
+                                          margin:
+                                              const EdgeInsets.only(right: 10),
                                           decoration: BoxDecoration(
                                             // color: Color.fromARGB(215, 246, 125, 117),
                                             border: Border.all(
-                                                color: Color.fromARGB(
+                                                color: const Color.fromARGB(
                                                     215, 246, 125, 117)),
                                             borderRadius:
                                                 BorderRadius.circular(30),
                                           ),
-                                          child: Center(
+                                          child: const Center(
                                             child: Text("Solution"),
                                           ),
                                         ),
@@ -261,8 +260,8 @@ class _c_examState extends State<c_exam> {
                                     )
                                   ],
                                 ),
-                                Divider(),
-                                SizedBox(
+                                const Divider(),
+                                const SizedBox(
                                   height: 10,
                                 ),
                               ],

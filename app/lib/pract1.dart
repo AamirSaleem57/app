@@ -14,10 +14,10 @@ class _pract1State extends State<pract1> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color.fromARGB(255, 229, 229, 229),
+      backgroundColor: const Color.fromARGB(255, 229, 229, 229),
       appBar: AppBar(
-        backgroundColor: Color.fromARGB(255, 229, 229, 229),
-        title: Text(
+        backgroundColor: const Color.fromARGB(255, 229, 229, 229),
+        title: const Text(
           "Details",
           style: TextStyle(
               color: Color.fromARGB(255, 2, 0, 107),
@@ -26,14 +26,14 @@ class _pract1State extends State<pract1> {
       ),
       body: Column(
         children: [
-          Container(
+          SizedBox(
             height: 240,
             width: MediaQuery.of(context).size.width,
             child: Column(
               children: [
                 Image.network(
                     "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIEzUmXlI4qfWzrYs5j6o_pxvsYnss2-NNJ0Bv97ECeQ&s"),
-                SizedBox(
+                const SizedBox(
                   height: 10,
                 ),
                 Container(
@@ -49,17 +49,17 @@ class _pract1State extends State<pract1> {
                       Container(
                           height: 18,
                           width: 22,
-                          color: Color.fromARGB(255, 255, 187, 0),
-                          child: Icon(
+                          color: const Color.fromARGB(255, 255, 187, 0),
+                          child: const Icon(
                             Icons.remove,
                             color: Colors.white,
                           )),
-                      Icon(Icons.view_sidebar_outlined),
+                      const Icon(Icons.view_sidebar_outlined),
                       Container(
                           height: 18,
                           width: 22,
-                          color: Color.fromARGB(255, 255, 187, 0),
-                          child: Icon(
+                          color: const Color.fromARGB(255, 255, 187, 0),
+                          child: const Icon(
                             Icons.add,
                             color: Colors.white,
                           )),
@@ -69,7 +69,7 @@ class _pract1State extends State<pract1> {
               ],
             ),
           ),
-          SizedBox(
+          const SizedBox(
             height: 20,
           ),
           Container(
@@ -83,26 +83,26 @@ class _pract1State extends State<pract1> {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    Text("Double Burger",
+                    const Text("Double Burger",
                         style: TextStyle(
                             color: Color.fromARGB(255, 2, 0, 107),
                             fontWeight: FontWeight.bold,
                             fontSize: 15)),
                     Container(
-                      child: Row(
+                      child: const Row(
                         children: [Icon(Icons.access_time), Text("5:15 Mon")],
                       ),
                     )
                   ],
                 ),
-                Text("Cash Deposit"),
-                SizedBox(
+                const Text("Cash Deposit"),
+                const SizedBox(
                   height: 5,
                 ),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    Text(
+                    const Text(
                       "Rs.150",
                       style: TextStyle(
                           color: Color.fromARGB(255, 255, 187, 0),
@@ -110,7 +110,7 @@ class _pract1State extends State<pract1> {
                           fontSize: 15),
                     ),
                     Container(
-                      child: Row(
+                      child: const Row(
                         children: [
                           Icon(
                             Icons.star,
@@ -122,35 +122,35 @@ class _pract1State extends State<pract1> {
                     )
                   ],
                 ),
-                SizedBox(
+                const SizedBox(
                   height: 5,
                 ),
-                Text(
+                const Text(
                   "Description",
                   style: TextStyle(
                       color: Color.fromARGB(255, 2, 0, 107),
                       fontWeight: FontWeight.bold,
                       fontSize: 20),
                 ),
-                SizedBox(
+                const SizedBox(
                   height: 5,
                 ),
-                Text(
+                const Text(
                     "Now order the product and get discount.Now order the product and get discount.Now order the product and get discount.Now order the product and get discount.Now order the product and get discount."),
-                SizedBox(
+                const SizedBox(
                   height: 15,
                 ),
                 Container(
                   decoration: BoxDecoration(
                     borderRadius: BorderRadius.circular(5),
-                    color: Color.fromARGB(255, 255, 187, 0),
+                    color: const Color.fromARGB(255, 255, 187, 0),
                   ),
                   height: 40,
                   width: MediaQuery.of(context).size.width - 30,
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
-                      SizedBox(
+                      const SizedBox(
                         height: 5,
                       ),
                       GestureDetector(
@@ -158,9 +158,9 @@ class _pract1State extends State<pract1> {
                           Navigator.push(
                               context,
                               MaterialPageRoute(
-                                  builder: (context) => pract2()));
+                                  builder: (context) => const pract2()));
                         },
-                        child: Text(
+                        child: const Text(
                           "Add to Cart",
                           style: TextStyle(
                               color: Color.fromARGB(255, 2, 0, 107),

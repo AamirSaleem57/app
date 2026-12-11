@@ -28,11 +28,11 @@ class _designState extends State<design> {
             Container(
               height: 200,
               width: MediaQuery.of(context).size.width,
-              color: Color.fromRGBO(139, 195, 74, 1),
+              color: const Color.fromRGBO(139, 195, 74, 1),
               child: Stack(
                 clipBehavior: Clip.none,
                 children: [
-                  Positioned(
+                  const Positioned(
                     top: 15,
                     left: 20,
                     child: Row(
@@ -54,13 +54,13 @@ class _designState extends State<design> {
                   Positioned(
                     top: 60,
                     child: Container(
-                      decoration: BoxDecoration(
+                      decoration: const BoxDecoration(
                         color: Color.fromARGB(148, 255, 255, 255),
                       ),
                       height: 50,
-                      margin: EdgeInsets.symmetric(horizontal: 25),
+                      margin: const EdgeInsets.symmetric(horizontal: 25),
                       width: MediaQuery.of(context).size.width - 50,
-                      child: Row(
+                      child: const Row(
                         children: [
                           Icon(
                             Icons.search,
@@ -79,8 +79,8 @@ class _designState extends State<design> {
                     child: Container(
                       // height: 120,
                       width: MediaQuery.of(context).size.width - 25,
-                      margin: EdgeInsets.symmetric(horizontal: 50),
-                      child: Container(
+                      margin: const EdgeInsets.symmetric(horizontal: 50),
+                      child: SizedBox(
                         height: 120,
                         child: ListView.builder(
                             itemCount: shop.length,
@@ -89,10 +89,11 @@ class _designState extends State<design> {
                               return Container(
                                 height: 120,
                                 width: 90,
-                                margin: EdgeInsets.only(right: 15),
+                                margin: const EdgeInsets.only(right: 15),
                                 child: Container(
                                   decoration: BoxDecoration(
-                                      color: Color.fromARGB(255, 255, 255, 255),
+                                      color: const Color.fromARGB(
+                                          255, 255, 255, 255),
                                       borderRadius: BorderRadius.circular(15)),
                                   child: Column(
                                     children: [
@@ -116,10 +117,10 @@ class _designState extends State<design> {
                 ],
               ),
             ),
-            SizedBox(
+            const SizedBox(
               height: 70,
             ),
-            Row(
+            const Row(
               mainAxisAlignment: MainAxisAlignment.spaceAround,
               children: [
                 Text(
@@ -135,7 +136,7 @@ class _designState extends State<design> {
                 ),
               ],
             ),
-            SizedBox(
+            const SizedBox(
               height: 30,
             ),
             Row(
@@ -164,7 +165,7 @@ class _designState extends State<design> {
                               "https://static.vecteezy.com/system/resources/previews/019/607/567/original/fast-food-vector-clipart-design-graphic-clipart-design-free-png.png"),
                         ),
                       ),
-                      Positioned(
+                      const Positioned(
                         bottom: 20,
                         left: 10,
                         child: Column(
@@ -208,7 +209,7 @@ class _designState extends State<design> {
                               "https://cdn-icons-png.flaticon.com/256/6039/6039575.png"),
                         ),
                       ),
-                      Positioned(
+                      const Positioned(
                         bottom: 20,
                         left: 10,
                         child: Column(
@@ -231,7 +232,7 @@ class _designState extends State<design> {
                 )
               ],
             ),
-            SizedBox(
+            const SizedBox(
               height: 30,
             ),
             Container(
@@ -239,7 +240,7 @@ class _designState extends State<design> {
                   borderRadius: BorderRadius.circular(30), color: Colors.white),
               height: 50,
               width: MediaQuery.of(context).size.width,
-              child: Row(
+              child: const Row(
                 mainAxisAlignment: MainAxisAlignment.spaceAround,
                 children: [
                   Icon(

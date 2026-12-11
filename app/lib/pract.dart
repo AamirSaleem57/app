@@ -35,7 +35,7 @@ class _MyGridState extends State<MyGrid> {
     return Scaffold(
       body: Column(
         children: [
-          Container(
+          SizedBox(
               height: 300,
               child: GridView.count(
                   crossAxisCount: 3,
@@ -44,8 +44,8 @@ class _MyGridState extends State<MyGrid> {
                   childAspectRatio: 1,
                   children: List.generate(20, (index) {
                     return Container(
-                      child: Text(name[index]),
                       color: Colors.red,
+                      child: Text(name[index]),
                     );
                   })))
         ],

@@ -38,14 +38,14 @@ class _c_mcqState extends State<c_mcq> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text("MCQ's in C language"),
-        backgroundColor: Color.fromARGB(215, 246, 125, 117),
+        title: const Text("MCQ's in C language"),
+        backgroundColor: const Color.fromARGB(215, 246, 125, 117),
       ),
       body: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 20),
         child: Column(
           children: [
-            SizedBox(
+            const SizedBox(
               height: 20,
             ),
             Container(
@@ -53,15 +53,15 @@ class _c_mcqState extends State<c_mcq> {
               width: MediaQuery.of(context).size.width,
               decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(20),
-                  color: Color.fromARGB(162, 133, 155, 78)),
+                  color: const Color.fromARGB(162, 133, 155, 78)),
               child: Image.network(
                   "https://seeklogo.com/images/C/c-programming-language-logo-9B32D017B1-seeklogo.com.png"),
             ),
-            SizedBox(
+            const SizedBox(
               height: 20,
             ),
             Container(
-              padding: EdgeInsets.symmetric(horizontal: 10),
+              padding: const EdgeInsets.symmetric(horizontal: 10),
               height: 400,
               width: MediaQuery.of(context).size.width,
               decoration: BoxDecoration(
@@ -70,18 +70,18 @@ class _c_mcqState extends State<c_mcq> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(
+                  const Text(
                     "Q: 1/100",
                     style: TextStyle(color: Color.fromARGB(215, 246, 125, 117)),
                   ),
-                  Text(
+                  const Text(
                     "Marks : 0",
                     style: TextStyle(color: Color.fromARGB(162, 133, 155, 78)),
                   ),
-                  SizedBox(
+                  const SizedBox(
                     height: 15,
                   ),
-                  Container(
+                  SizedBox(
                     height: 300,
                     child: mcqsData.isNotEmpty
                         ? ListView.builder(
@@ -89,16 +89,16 @@ class _c_mcqState extends State<c_mcq> {
                             itemBuilder: ((context, index) => Column(
                                   children: [
                                     Text(mcqsData[counter]['que']),
-                                    SizedBox(
+                                    const SizedBox(
                                       height: 15,
                                     ),
                                     Container(
-                                      padding:
-                                          EdgeInsets.symmetric(horizontal: 20),
+                                      padding: const EdgeInsets.symmetric(
+                                          horizontal: 20),
                                       height: 35,
                                       width: MediaQuery.of(context).size.width,
                                       decoration: BoxDecoration(
-                                          color: Color.fromARGB(
+                                          color: const Color.fromARGB(
                                               213, 207, 207, 207),
                                           borderRadius:
                                               BorderRadius.circular(20)),
@@ -110,16 +110,16 @@ class _c_mcqState extends State<c_mcq> {
                                         ],
                                       ),
                                     ),
-                                    SizedBox(
+                                    const SizedBox(
                                       height: 10,
                                     ),
                                     Container(
-                                      padding:
-                                          EdgeInsets.symmetric(horizontal: 20),
+                                      padding: const EdgeInsets.symmetric(
+                                          horizontal: 20),
                                       height: 35,
                                       width: MediaQuery.of(context).size.width,
                                       decoration: BoxDecoration(
-                                          color: Color.fromARGB(
+                                          color: const Color.fromARGB(
                                               213, 207, 207, 207),
                                           borderRadius:
                                               BorderRadius.circular(20)),
@@ -131,16 +131,16 @@ class _c_mcqState extends State<c_mcq> {
                                         ],
                                       ),
                                     ),
-                                    SizedBox(
+                                    const SizedBox(
                                       height: 10,
                                     ),
                                     Container(
-                                      padding:
-                                          EdgeInsets.symmetric(horizontal: 20),
+                                      padding: const EdgeInsets.symmetric(
+                                          horizontal: 20),
                                       height: 35,
                                       width: MediaQuery.of(context).size.width,
                                       decoration: BoxDecoration(
-                                          color: Color.fromARGB(
+                                          color: const Color.fromARGB(
                                               213, 207, 207, 207),
                                           borderRadius:
                                               BorderRadius.circular(20)),
@@ -156,7 +156,7 @@ class _c_mcqState extends State<c_mcq> {
                                 )))
                         : Container(),
                   ),
-                  SizedBox(
+                  const SizedBox(
                     height: 10,
                   ),
                   Row(
@@ -167,9 +167,9 @@ class _c_mcqState extends State<c_mcq> {
                         height: 35,
                         width: 100,
                         decoration: BoxDecoration(
-                            color: Color.fromARGB(215, 246, 125, 117),
+                            color: const Color.fromARGB(215, 246, 125, 117),
                             borderRadius: BorderRadius.circular(30)),
-                        child: Text("See Answer"),
+                        child: const Text("See Answer"),
                       ),
                       GestureDetector(
                         onTap: () {
@@ -182,9 +182,9 @@ class _c_mcqState extends State<c_mcq> {
                           height: 35,
                           width: 100,
                           decoration: BoxDecoration(
-                              color: Color.fromARGB(215, 246, 125, 117),
+                              color: const Color.fromARGB(215, 246, 125, 117),
                               borderRadius: BorderRadius.circular(30)),
-                          child: Text("Next"),
+                          child: const Text("Next"),
                         ),
                       ),
                     ],

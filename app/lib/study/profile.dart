@@ -14,7 +14,7 @@ class _profileState extends State<profile> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: Color.fromARGB(217, 242, 103, 93),
+        backgroundColor: const Color.fromARGB(217, 242, 103, 93),
       ),
       body: SingleChildScrollView(
         child: Column(
@@ -22,8 +22,8 @@ class _profileState extends State<profile> {
             Container(
               height: 100,
               width: MediaQuery.of(context).size.width,
-              color: Color.fromARGB(217, 242, 103, 93),
-              child: Column(
+              color: const Color.fromARGB(217, 242, 103, 93),
+              child: const Column(
                 // mainAxisAlignment: MainAxisAlignment.center,
                 children: [
                   Text(
@@ -39,7 +39,7 @@ class _profileState extends State<profile> {
                 ],
               ),
             ),
-            Container(
+            SizedBox(
               height: 100,
               child: Stack(
                 clipBehavior: Clip.none,
@@ -54,9 +54,9 @@ class _profileState extends State<profile> {
                         width: 100,
                         decoration: BoxDecoration(
                             borderRadius: BorderRadius.circular(50),
-                            color: Color.fromARGB(255, 255, 211, 196),
+                            color: const Color.fromARGB(255, 255, 211, 196),
                             border: Border.all(color: Colors.white, width: 3)),
-                        child: Icon(
+                        child: const Icon(
                           Icons.person,
                           size: 50,
                         ),
@@ -66,17 +66,17 @@ class _profileState extends State<profile> {
                 ],
               ),
             ),
-            SizedBox(
+            const SizedBox(
               height: 15,
             ),
             Container(
               height: 50,
-              padding: EdgeInsets.symmetric(horizontal: 20),
+              padding: const EdgeInsets.symmetric(horizontal: 20),
               width: MediaQuery.of(context).size.width - 20,
               decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(10),
-                  color: Color.fromARGB(217, 242, 103, 93)),
-              child: Row(
+                  color: const Color.fromARGB(217, 242, 103, 93)),
+              child: const Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
                   Text(
@@ -90,17 +90,17 @@ class _profileState extends State<profile> {
                 ],
               ),
             ),
-            SizedBox(
+            const SizedBox(
               height: 15,
             ),
             Container(
               height: 50,
-              padding: EdgeInsets.symmetric(horizontal: 20),
+              padding: const EdgeInsets.symmetric(horizontal: 20),
               width: MediaQuery.of(context).size.width - 20,
               decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(10),
-                  color: Color.fromARGB(217, 242, 103, 93)),
-              child: Row(
+                  color: const Color.fromARGB(217, 242, 103, 93)),
+              child: const Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
                   Text(
@@ -114,17 +114,17 @@ class _profileState extends State<profile> {
                 ],
               ),
             ),
-            SizedBox(
+            const SizedBox(
               height: 15,
             ),
             Container(
               height: 50,
-              padding: EdgeInsets.symmetric(horizontal: 20),
+              padding: const EdgeInsets.symmetric(horizontal: 20),
               width: 150,
               decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(10),
-                  color: Color.fromARGB(217, 242, 103, 93)),
-              child: Center(
+                  color: const Color.fromARGB(217, 242, 103, 93)),
+              child: const Center(
                 child: Text(
                   "Logout",
                   style: TextStyle(

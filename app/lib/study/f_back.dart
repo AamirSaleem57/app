@@ -17,7 +17,7 @@ class _f_backState extends State<f_back> {
       body: SingleChildScrollView(
         child: Column(
           children: [
-            Container(
+            SizedBox(
               height: 300,
               width: MediaQuery.of(context).size.width,
               child: ClipRRect(
@@ -29,7 +29,7 @@ class _f_backState extends State<f_back> {
             Container(
               height: 40,
               width: 300,
-              padding: EdgeInsets.symmetric(horizontal: 50),
+              padding: const EdgeInsets.symmetric(horizontal: 50),
               // color: Colors.green,
               child: RatingBar(
                 filledIcon: Icons.star,
@@ -39,36 +39,36 @@ class _f_backState extends State<f_back> {
                 maxRating: 5,
               ),
             ),
-            SizedBox(
+            const SizedBox(
               height: 15,
             ),
             Container(
-              margin: EdgeInsets.symmetric(horizontal: 25),
-              padding: EdgeInsets.only(left: 10),
+              margin: const EdgeInsets.symmetric(horizontal: 25),
+              padding: const EdgeInsets.only(left: 10),
               height: 200,
               decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(15),
-                  color: Color.fromARGB(255, 251, 171, 91)),
+                  color: const Color.fromARGB(255, 251, 171, 91)),
               child: TextFormField(
                 // controller: mess,
                 keyboardType: TextInputType.name,
-                decoration: InputDecoration(
+                decoration: const InputDecoration(
                     hintText: "Message",
                     border: InputBorder.none,
                     hintStyle: TextStyle(color: Colors.white)),
               ),
             ),
-            SizedBox(
+            const SizedBox(
               height: 15,
             ),
             Container(
               height: 50,
-              padding: EdgeInsets.symmetric(horizontal: 20),
+              padding: const EdgeInsets.symmetric(horizontal: 20),
               width: 150,
               decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(10),
-                  color: Color.fromARGB(255, 251, 171, 91)),
-              child: Center(
+                  color: const Color.fromARGB(255, 251, 171, 91)),
+              child: const Center(
                 child: Text(
                   "Submit",
                   style: TextStyle(

@@ -14,10 +14,10 @@ class _pract2State extends State<pract2> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color.fromARGB(255, 229, 229, 229),
+      backgroundColor: const Color.fromARGB(255, 229, 229, 229),
       appBar: AppBar(
-        backgroundColor: Color.fromARGB(255, 229, 229, 229),
-        title: Text(
+        backgroundColor: const Color.fromARGB(255, 229, 229, 229),
+        title: const Text(
           "Check Out",
           style: TextStyle(
               color: Color.fromARGB(255, 2, 0, 107),
@@ -26,7 +26,7 @@ class _pract2State extends State<pract2> {
       ),
       body: Column(
         children: [
-          Text(
+          const Text(
             "Your Order",
             style:
                 TextStyle(color: Color.fromARGB(255, 2, 0, 107), fontSize: 20),
@@ -48,7 +48,7 @@ class _pract2State extends State<pract2> {
                     )
                   ],
                 ),
-                Column(
+                const Column(
                   children: [
                     Text(
                       "Zinger Burger",
@@ -67,17 +67,17 @@ class _pract2State extends State<pract2> {
                       Container(
                           height: 18,
                           width: 22,
-                          color: Color.fromARGB(255, 255, 187, 0),
-                          child: Icon(
+                          color: const Color.fromARGB(255, 255, 187, 0),
+                          child: const Icon(
                             Icons.remove,
                             color: Colors.white,
                           )),
-                      Icon(Icons.view_compact),
+                      const Icon(Icons.view_compact),
                       Container(
                           height: 18,
                           width: 22,
-                          color: Color.fromARGB(255, 255, 187, 0),
-                          child: Icon(
+                          color: const Color.fromARGB(255, 255, 187, 0),
+                          child: const Icon(
                             Icons.add,
                             color: Colors.white,
                           )),
@@ -87,7 +87,7 @@ class _pract2State extends State<pract2> {
               ],
             ),
           ),
-          SizedBox(
+          const SizedBox(
             height: 20,
           ),
           Row(
@@ -111,7 +111,7 @@ class _pract2State extends State<pract2> {
                         )
                       ],
                     ),
-                    Column(
+                    const Column(
                       children: [
                         Text(
                           "Cheese Burger",
@@ -130,17 +130,17 @@ class _pract2State extends State<pract2> {
                           Container(
                               height: 18,
                               width: 22,
-                              color: Color.fromARGB(255, 255, 187, 0),
-                              child: Icon(
+                              color: const Color.fromARGB(255, 255, 187, 0),
+                              child: const Icon(
                                 Icons.remove,
                                 color: Colors.white,
                               )),
-                          Icon(Icons.view_compact),
+                          const Icon(Icons.view_compact),
                           Container(
                               height: 18,
                               width: 22,
-                              color: Color.fromARGB(255, 255, 187, 0),
-                              child: Icon(
+                              color: const Color.fromARGB(255, 255, 187, 0),
+                              child: const Icon(
                                 Icons.add,
                                 color: Colors.white,
                               )),
@@ -155,15 +155,15 @@ class _pract2State extends State<pract2> {
                 width: 40,
                 decoration: BoxDecoration(
                     borderRadius: BorderRadius.circular(5),
-                    color: Color.fromARGB(255, 253, 183, 178)),
-                child: Icon(
+                    color: const Color.fromARGB(255, 253, 183, 178)),
+                child: const Icon(
                   Icons.delete,
                   color: Colors.red,
                 ),
               )
             ],
           ),
-          SizedBox(
+          const SizedBox(
             height: 20,
           ),
           Container(
@@ -183,7 +183,7 @@ class _pract2State extends State<pract2> {
                     )
                   ],
                 ),
-                Column(
+                const Column(
                   children: [
                     Text(
                       "Zinger Burger",
@@ -202,17 +202,17 @@ class _pract2State extends State<pract2> {
                       Container(
                           height: 18,
                           width: 22,
-                          color: Color.fromARGB(255, 255, 187, 0),
-                          child: Icon(
+                          color: const Color.fromARGB(255, 255, 187, 0),
+                          child: const Icon(
                             Icons.remove,
                             color: Colors.white,
                           )),
-                      Icon(Icons.view_compact),
+                      const Icon(Icons.view_compact),
                       Container(
                           height: 18,
                           width: 22,
-                          color: Color.fromARGB(255, 255, 187, 0),
-                          child: Icon(
+                          color: const Color.fromARGB(255, 255, 187, 0),
+                          child: const Icon(
                             Icons.add,
                             color: Colors.white,
                           )),
@@ -222,21 +222,21 @@ class _pract2State extends State<pract2> {
               ],
             ),
           ),
-          SizedBox(
+          const SizedBox(
             height: 30,
           ),
-          Divider(),
-          SizedBox(
+          const Divider(),
+          const SizedBox(
             height: 20,
           ),
-          Row(
+          const Row(
             mainAxisAlignment: MainAxisAlignment.spaceAround,
             children: [Text("Dilivery Charges"), Text("50.00")],
           ),
-          SizedBox(
+          const SizedBox(
             height: 20,
           ),
-          Row(
+          const Row(
             mainAxisAlignment: MainAxisAlignment.spaceAround,
             children: [
               Text(
@@ -253,28 +253,30 @@ class _pract2State extends State<pract2> {
               )
             ],
           ),
-          SizedBox(
+          const SizedBox(
             height: 15,
           ),
           Container(
             decoration: BoxDecoration(
               borderRadius: BorderRadius.circular(5),
-              color: Color.fromARGB(255, 255, 187, 0),
+              color: const Color.fromARGB(255, 255, 187, 0),
             ),
             height: 40,
             width: MediaQuery.of(context).size.width - 30,
             child: Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                SizedBox(
+                const SizedBox(
                   height: 5,
                 ),
                 GestureDetector(
                   onTap: () {
-                    Navigator.push(context,
-                        MaterialPageRoute(builder: (context) => pract3()));
+                    Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                            builder: (context) => const pract3()));
                   },
-                  child: Text(
+                  child: const Text(
                     "Add to Cart",
                     style: TextStyle(
                         color: Color.fromARGB(255, 2, 0, 107),
@@ -284,7 +286,7 @@ class _pract2State extends State<pract2> {
               ],
             ),
           ),
-          SizedBox(
+          const SizedBox(
             height: 20,
           ),
           Container(
@@ -292,7 +294,7 @@ class _pract2State extends State<pract2> {
                 borderRadius: BorderRadius.circular(10), color: Colors.white),
             height: 50,
             width: MediaQuery.of(context).size.width,
-            child: Row(
+            child: const Row(
               mainAxisAlignment: MainAxisAlignment.spaceAround,
               children: [
                 Icon(

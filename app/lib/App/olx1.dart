@@ -65,7 +65,7 @@ class _olx1State extends State<olx1> {
     return Scaffold(
       appBar: AppBar(
         // leading:
-        title: Text(
+        title: const Text(
           "olx",
           style: TextStyle(
             color: Colors.black,
@@ -75,7 +75,7 @@ class _olx1State extends State<olx1> {
         ),
         actions: [
           Container(
-            margin: EdgeInsets.only(right: 90),
+            margin: const EdgeInsets.only(right: 90),
             child: Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
@@ -84,13 +84,13 @@ class _olx1State extends State<olx1> {
                   width: 50,
                   decoration: BoxDecoration(
                       borderRadius: BorderRadius.circular(50),
-                      color: Color.fromARGB(255, 255, 211, 208)),
-                  child: Icon(Icons.car_crash_outlined),
+                      color: const Color.fromARGB(255, 255, 211, 208)),
+                  child: const Icon(Icons.car_crash_outlined),
                 ),
-                SizedBox(
+                const SizedBox(
                   width: 10,
                 ),
-                Text(
+                const Text(
                   "Motors",
                   style: TextStyle(
                       color: Colors.black, fontWeight: FontWeight.bold),
@@ -99,7 +99,7 @@ class _olx1State extends State<olx1> {
             ),
           ),
           Container(
-            margin: EdgeInsets.only(right: 90),
+            margin: const EdgeInsets.only(right: 90),
             child: Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
@@ -108,12 +108,12 @@ class _olx1State extends State<olx1> {
                     width: 50,
                     decoration: BoxDecoration(
                         borderRadius: BorderRadius.circular(50),
-                        color: Color.fromARGB(255, 255, 211, 208)),
-                    child: Icon(Icons.add_home_outlined)),
-                SizedBox(
+                        color: const Color.fromARGB(255, 255, 211, 208)),
+                    child: const Icon(Icons.add_home_outlined)),
+                const SizedBox(
                   width: 10,
                 ),
-                Text(
+                const Text(
                   "Property",
                   style: TextStyle(
                       color: Colors.black, fontWeight: FontWeight.bold),
@@ -125,13 +125,13 @@ class _olx1State extends State<olx1> {
       ),
       body: SingleChildScrollView(
         child: Column(children: [
-          Container(
+          SizedBox(
             width: MediaQuery.of(context).size.width * 0.95,
             child: Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
                 Container(
-                  child: Row(
+                  child: const Row(
                     children: [
                       Icon(
                         Icons.location_on_outlined,
@@ -146,11 +146,11 @@ class _olx1State extends State<olx1> {
                     ],
                   ),
                 ),
-                Icon(Icons.notifications_active_outlined)
+                const Icon(Icons.notifications_active_outlined)
               ],
             ),
           ),
-          SizedBox(
+          const SizedBox(
             height: 10,
           ),
           Container(
@@ -159,7 +159,7 @@ class _olx1State extends State<olx1> {
             decoration: BoxDecoration(
                 borderRadius: BorderRadius.circular(5),
                 border: Border.all(color: Colors.grey)),
-            child: Row(
+            child: const Row(
               children: [
                 Icon(Icons.search),
                 Text(
@@ -169,10 +169,10 @@ class _olx1State extends State<olx1> {
               ],
             ),
           ),
-          SizedBox(
+          const SizedBox(
             height: 10,
           ),
-          Container(
+          SizedBox(
             height: 250,
             width: MediaQuery.of(context).size.width,
             child: Row(
@@ -185,12 +185,12 @@ class _olx1State extends State<olx1> {
               ],
             ),
           ),
-          SizedBox(
+          const SizedBox(
             height: 10,
           ),
-          Container(
+          SizedBox(
             width: MediaQuery.of(context).size.width * 0.9,
-            child: Row(
+            child: const Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               // ignore: prefer_const_literals_to_create_immutables
               children: [
@@ -211,7 +211,7 @@ class _olx1State extends State<olx1> {
           Container(
             height: 100,
             width: MediaQuery.of(context).size.width,
-            margin: EdgeInsets.only(left: 10),
+            margin: const EdgeInsets.only(left: 10),
             child: ListView.builder(
                 scrollDirection: Axis.horizontal,
                 itemCount: img.length,
@@ -229,7 +229,7 @@ class _olx1State extends State<olx1> {
                           Container(
                             height: 60,
                             width: 60,
-                            padding: EdgeInsets.all(10),
+                            padding: const EdgeInsets.all(10),
                             decoration: BoxDecoration(
                                 color: const Color.fromARGB(255, 255, 211, 208),
                                 borderRadius: BorderRadius.circular(100)),
@@ -250,12 +250,12 @@ class _olx1State extends State<olx1> {
                   );
                 }),
           ),
-          SizedBox(
+          const SizedBox(
             height: 10,
           ),
-          Container(
+          SizedBox(
             width: MediaQuery.of(context).size.width * 0.9,
-            child: Row(
+            child: const Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
                 Text(
@@ -272,13 +272,13 @@ class _olx1State extends State<olx1> {
               ],
             ),
           ),
-          SizedBox(
+          const SizedBox(
             height: 10,
           ),
           Container(
             height: 220,
             width: MediaQuery.of(context).size.width,
-            margin: EdgeInsets.only(left: 10),
+            margin: const EdgeInsets.only(left: 10),
             child: ListView.builder(
                 scrollDirection: Axis.horizontal,
                 itemCount: pho.length,
@@ -322,12 +322,12 @@ class _olx1State extends State<olx1> {
                   );
                 }),
           ),
-          SizedBox(
+          const SizedBox(
             height: 10,
           ),
-          Container(
+          SizedBox(
             width: MediaQuery.of(context).size.width * 0.9,
-            child: Row(
+            child: const Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
                 Text(
@@ -341,13 +341,13 @@ class _olx1State extends State<olx1> {
               ],
             ),
           ),
-          SizedBox(
+          const SizedBox(
             height: 10,
           ),
           Container(
             height: 220,
             width: MediaQuery.of(context).size.width,
-            margin: EdgeInsets.only(left: 10),
+            margin: const EdgeInsets.only(left: 10),
             child: ListView.builder(
                 scrollDirection: Axis.horizontal,
                 itemCount: car_pho.length,
@@ -391,12 +391,12 @@ class _olx1State extends State<olx1> {
                   );
                 }),
           ),
-          SizedBox(
+          const SizedBox(
             height: 10,
           ),
-          Container(
+          SizedBox(
             width: MediaQuery.of(context).size.width * 0.9,
-            child: Row(
+            child: const Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
                 Text(
@@ -410,13 +410,13 @@ class _olx1State extends State<olx1> {
               ],
             ),
           ),
-          SizedBox(
+          const SizedBox(
             height: 10,
           ),
           Container(
             height: 220,
             width: MediaQuery.of(context).size.width,
-            margin: EdgeInsets.only(left: 10),
+            margin: const EdgeInsets.only(left: 10),
             child: ListView.builder(
                 scrollDirection: Axis.horizontal,
                 itemCount: motor_pho.length,
@@ -479,21 +479,21 @@ class _olx1State extends State<olx1> {
             IconButton(
                 enableFeedback: false,
                 onPressed: () {},
-                icon: Icon(
+                icon: const Icon(
                   Icons.message,
                   size: 35,
                 )),
             IconButton(
                 enableFeedback: false,
                 onPressed: () {},
-                icon: Icon(
+                icon: const Icon(
                   Icons.ads_click,
                   size: 35,
                 )),
             IconButton(
                 enableFeedback: false,
                 onPressed: () {},
-                icon: Icon(
+                icon: const Icon(
                   Icons.supervisor_account_outlined,
                   size: 35,
                 ))

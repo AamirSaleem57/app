@@ -13,7 +13,12 @@ class navbar extends StatefulWidget {
 }
 
 class _navbarState extends State<navbar> {
-  List screen = [education(), contactus(), signin(), signup()];
+  List screen = [
+    const education(),
+    const contactus(),
+    const signin(),
+    const signup()
+  ];
   int index = 0;
   @override
   Widget build(BuildContext context) {
@@ -22,7 +27,7 @@ class _navbarState extends State<navbar> {
       bottomNavigationBar: Container(
         height: 60,
         width: MediaQuery.of(context).size.width,
-        color: Color.fromARGB(217, 242, 103, 93),
+        color: const Color.fromARGB(217, 242, 103, 93),
         child: Row(
           mainAxisAlignment: MainAxisAlignment.spaceAround,
           children: [
@@ -44,7 +49,7 @@ class _navbarState extends State<navbar> {
                     index = 1;
                   });
                 },
-                icon: Icon(
+                icon: const Icon(
                   Icons.contact_page_outlined,
                   size: 30,
                 )),
@@ -55,7 +60,7 @@ class _navbarState extends State<navbar> {
                     index = 2;
                   });
                 },
-                icon: Icon(
+                icon: const Icon(
                   Icons.rate_review_outlined,
                   size: 30,
                 )),
@@ -66,7 +71,7 @@ class _navbarState extends State<navbar> {
                     index = 3;
                   });
                 },
-                icon: Icon(
+                icon: const Icon(
                   Icons.person_2_outlined,
                   size: 30,
                 ))

@@ -31,9 +31,9 @@ class _contactusState extends State<contactus> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: Color.fromARGB(255, 233, 223, 223),
+        backgroundColor: const Color.fromARGB(255, 233, 223, 223),
       ),
-      backgroundColor: Color.fromARGB(255, 233, 223, 223),
+      backgroundColor: const Color.fromARGB(255, 233, 223, 223),
       body: SingleChildScrollView(
         child: Column(
           children: [
@@ -45,66 +45,66 @@ class _contactusState extends State<contactus> {
             //   child: Image.network(
             //   "https://png.pngtree.com/png-clipart/20230804/original/pngtree-vector-blue-contact-icon-wired-simple-vector-vector-picture-image_9536439.png"),
             // ),
-            Text(
+            const Text(
               "Contact Us",
               style: TextStyle(
                   // color: Colors.white,
                   fontWeight: FontWeight.bold,
                   fontSize: 20),
             ),
-            SizedBox(
+            const SizedBox(
               height: 30,
             ),
             Container(
-              margin: EdgeInsets.symmetric(horizontal: 25),
-              padding: EdgeInsets.only(left: 10),
+              margin: const EdgeInsets.symmetric(horizontal: 25),
+              padding: const EdgeInsets.only(left: 10),
               decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(15), color: Colors.white),
               child: TextFormField(
                 controller: name,
                 keyboardType: TextInputType.name,
-                decoration: InputDecoration(
+                decoration: const InputDecoration(
                     hintText: "Name Surname", border: InputBorder.none),
               ),
             ),
-            SizedBox(
+            const SizedBox(
               height: 10,
             ),
             Container(
-              margin: EdgeInsets.symmetric(horizontal: 25),
-              padding: EdgeInsets.only(left: 10),
+              margin: const EdgeInsets.symmetric(horizontal: 25),
+              padding: const EdgeInsets.only(left: 10),
               decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(15), color: Colors.white),
               child: TextFormField(
                 controller: mail,
                 keyboardType: TextInputType.name,
-                decoration: InputDecoration(
+                decoration: const InputDecoration(
                     hintText: "Email /Phone Number", border: InputBorder.none),
               ),
             ),
-            SizedBox(
+            const SizedBox(
               height: 10,
             ),
             Container(
-              margin: EdgeInsets.symmetric(horizontal: 25),
-              padding: EdgeInsets.only(left: 10),
+              margin: const EdgeInsets.symmetric(horizontal: 25),
+              padding: const EdgeInsets.only(left: 10),
               height: 200,
               decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(15), color: Colors.white),
               child: TextFormField(
                 controller: mess,
                 keyboardType: TextInputType.name,
-                decoration: InputDecoration(
+                decoration: const InputDecoration(
                     hintText: "Message", border: InputBorder.none),
               ),
             ),
-            SizedBox(
+            const SizedBox(
               height: 30,
             ),
             GestureDetector(
               onTap: () {
-                Navigator.push(
-                    context, MaterialPageRoute(builder: (context) => olx1()));
+                Navigator.push(context,
+                    MaterialPageRoute(builder: (context) => const olx1()));
                 addContact();
               },
               child: Container(
@@ -113,7 +113,7 @@ class _contactusState extends State<contactus> {
                     color: Colors.white),
                 height: 50,
                 width: MediaQuery.of(context).size.width - 50,
-                child: Center(
+                child: const Center(
                     child: Text(
                   "Send",
                   style: TextStyle(color: Colors.black, fontSize: 20),

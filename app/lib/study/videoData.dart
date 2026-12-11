@@ -40,8 +40,8 @@ class _VideoDataState extends State<VideoData> {
   Widget build(BuildContext context) {
     return Scaffold(
         appBar: AppBar(
-          title: Text("C Course Videos"),
-          backgroundColor: Color.fromARGB(215, 246, 125, 117),
+          title: const Text("C Course Videos"),
+          backgroundColor: const Color.fromARGB(215, 246, 125, 117),
         ),
         body: ListView.builder(
           itemCount: video.length,
@@ -52,7 +52,7 @@ class _VideoDataState extends State<VideoData> {
               children: [
                 Container(
                   height: 80,
-                  margin: EdgeInsets.only(bottom: 20),
+                  margin: const EdgeInsets.only(bottom: 20),
                   child: Container(
                     decoration: BoxDecoration(
                       borderRadius: BorderRadius.circular(20),
@@ -71,7 +71,7 @@ class _VideoDataState extends State<VideoData> {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           mainAxisAlignment: MainAxisAlignment.center,
                           children: [
-                            Container(
+                            SizedBox(
                                 width: MediaQuery.of(context).size.width * 0.62,
                                 child: Text(video[index]['name'])),
                           ],
@@ -80,7 +80,7 @@ class _VideoDataState extends State<VideoData> {
                     ),
                   ),
                 ),
-                Divider()
+                const Divider()
               ],
             );
           },

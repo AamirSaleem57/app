@@ -13,9 +13,9 @@ class _homeState extends State<home> {
   Widget build(BuildContext context) {
     return Scaffold(
         appBar: AppBar(
-          title: Text("Facebook"),
-          leading: Icon(Icons.access_time),
-          actions: [Icon(Icons.access_alarm)],
+          title: const Text("Facebook"),
+          leading: const Icon(Icons.access_time),
+          actions: const [Icon(Icons.access_alarm)],
           backgroundColor: Colors.grey,
         ),
         body: Container(

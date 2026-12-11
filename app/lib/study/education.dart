@@ -67,11 +67,11 @@ class _educationState extends State<education> {
           child: Column(
             children: [
               Center(
-                child: Container(
+                child: SizedBox(
                   height: 80,
                   // width: MediaQuery.of(context).size.width - 20,
                   // color: Colors.blueGrey,
-                  child: Row(
+                  child: const Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
                       Column(
@@ -109,19 +109,19 @@ class _educationState extends State<education> {
                   ),
                 ),
               ),
-              SizedBox(
+              const SizedBox(
                 height: 30,
               ),
               Container(
                 height: 150,
                 decoration: BoxDecoration(
                     borderRadius: BorderRadius.circular(20),
-                    color: Color.fromARGB(217, 242, 103, 93)),
+                    color: const Color.fromARGB(217, 242, 103, 93)),
                 // width: MediaQuery.of(context).size.width - 20,
                 child: Row(
                   mainAxisAlignment: MainAxisAlignment.spaceAround,
                   children: [
-                    Column(
+                    const Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Text(
@@ -144,13 +144,13 @@ class _educationState extends State<education> {
                   ],
                 ),
               ),
-              SizedBox(
+              const SizedBox(
                 height: 20,
               ),
-              Container(
+              SizedBox(
                 height: 25,
                 // width: MediaQuery.of(context).size.width - 20,
-                child: Row(
+                child: const Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
                     Text(
@@ -164,21 +164,21 @@ class _educationState extends State<education> {
                   ],
                 ),
               ),
-              SizedBox(
+              const SizedBox(
                 height: 10,
               ),
-              Container(
+              SizedBox(
                 height: 20,
                 width: MediaQuery.of(context).size.width - 20,
-                child: Text(
+                child: const Text(
                   "Students of computer science",
                   style: TextStyle(color: Colors.grey),
                 ),
               ),
-              SizedBox(
+              const SizedBox(
                 height: 20,
               ),
-              Container(
+              SizedBox(
                   height: 100,
                   width: MediaQuery.of(context).size.width,
                   // color: Colors.blue,
@@ -203,33 +203,33 @@ class _educationState extends State<education> {
                               width: 70,
                               decoration: BoxDecoration(
                                 borderRadius: BorderRadius.circular(20),
-                                color: Color.fromARGB(215, 246, 125, 117),
+                                color: const Color.fromARGB(215, 246, 125, 117),
                               ),
                               child: ClipRRect(
                                 borderRadius: BorderRadius.circular(40),
                                 child: Image.network(courseList[index]['img']),
                               ),
                             ),
-                            SizedBox(
+                            const SizedBox(
                               height: 5,
                             ),
                             Text(
                               courseList[index]['name'],
-                              style: TextStyle(fontSize: 15),
+                              style: const TextStyle(fontSize: 15),
                             )
                           ],
                         ),
                       ),
                     ),
                   )),
-              SizedBox(
+              const SizedBox(
                 height: 30,
               ),
-              Container(
+              SizedBox(
                 height: 30,
                 // color: Colors.green,
                 width: MediaQuery.of(context).size.width,
-                child: Row(
+                child: const Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
                     Text(
@@ -243,20 +243,20 @@ class _educationState extends State<education> {
                   ],
                 ),
               ),
-              SizedBox(
+              const SizedBox(
                 height: 20,
               ),
               ListView.builder(
                 itemCount: recommendedList.length,
                 shrinkWrap: true,
-                physics: NeverScrollableScrollPhysics(),
+                physics: const NeverScrollableScrollPhysics(),
                 scrollDirection: Axis.vertical,
                 itemBuilder: (context, index) {
                   return Column(
                     children: [
                       Container(
                         height: 80,
-                        margin: EdgeInsets.only(bottom: 20),
+                        margin: const EdgeInsets.only(bottom: 20),
                         child: Container(
                           decoration: BoxDecoration(
                             borderRadius: BorderRadius.circular(20),
@@ -271,7 +271,7 @@ class _educationState extends State<education> {
                                   width: 100,
                                 ),
                               ),
-                              Container(
+                              SizedBox(
                                   width:
                                       MediaQuery.of(context).size.width - 160,
                                   child: Text(recommendedList[index]['name']))
@@ -279,7 +279,7 @@ class _educationState extends State<education> {
                           ),
                         ),
                       ),
-                      Divider()
+                      const Divider()
                     ],
                   );
                 },

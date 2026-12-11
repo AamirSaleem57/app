@@ -13,7 +13,7 @@ class _contactState extends State<contact> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(),
-      body: SingleChildScrollView(
+      body: const SingleChildScrollView(
         child: Column(),
       ),
     );

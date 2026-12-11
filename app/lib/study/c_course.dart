@@ -24,31 +24,32 @@ class _c_courseState extends State<c_course> {
         title: Text(widget.name.toString()),
       ),
       body: Padding(
-        padding: EdgeInsets.symmetric(horizontal: 20),
+        padding: const EdgeInsets.symmetric(horizontal: 20),
         child: SingleChildScrollView(
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Container(
+              SizedBox(
                 height: 300,
                 width: MediaQuery.of(context).size.width,
                 // color: Colors.amber,
                 child: Image.network(
                     "https://toppng.com/uploads/preview/code-text-programming-letters-symbols-11569818411fpnugmoo1n.jpg"),
               ),
-              SizedBox(
+              const SizedBox(
                 height: 10,
               ),
               Row(
                 mainAxisAlignment: MainAxisAlignment.start,
                 children: [
                   Text(
-                    "See all context of " + widget.name,
-                    style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+                    "See all context of ${widget.name}",
+                    style: const TextStyle(
+                        fontSize: 20, fontWeight: FontWeight.bold),
                   ),
                 ],
               ),
-              SizedBox(
+              const SizedBox(
                 height: 15,
               ),
               GestureDetector(
@@ -59,7 +60,7 @@ class _c_courseState extends State<c_course> {
                         builder: (context) => VideoData(video: widget.id),
                       ));
                 },
-                child: Container(
+                child: SizedBox(
                   height: 100,
                   width: MediaQuery.of(context).size.width,
                   // color: Colors.blue,
@@ -71,11 +72,11 @@ class _c_courseState extends State<c_course> {
                         width: MediaQuery.of(context).size.width - 220,
                         decoration: BoxDecoration(
                             borderRadius: BorderRadius.circular(10),
-                            color: Color.fromARGB(215, 246, 125, 117)),
+                            color: const Color.fromARGB(215, 246, 125, 117)),
                         child: Row(
                           mainAxisAlignment: MainAxisAlignment.spaceAround,
                           children: [
-                            Text(
+                            const Text(
                               "Video",
                               style: TextStyle(
                                   fontWeight: FontWeight.bold, fontSize: 25),
@@ -105,7 +106,7 @@ class _c_courseState extends State<c_course> {
                           width: MediaQuery.of(context).size.width - 220,
                           decoration: BoxDecoration(
                               borderRadius: BorderRadius.circular(10),
-                              color: Color.fromARGB(215, 246, 125, 117)),
+                              color: const Color.fromARGB(215, 246, 125, 117)),
                           child: Row(
                             mainAxisAlignment: MainAxisAlignment.spaceAround,
                             children: [
@@ -117,7 +118,7 @@ class _c_courseState extends State<c_course> {
                                   width: 50,
                                 ),
                               ),
-                              Text(
+                              const Text(
                                 "Topic",
                                 style: TextStyle(
                                     fontWeight: FontWeight.bold, fontSize: 25),
@@ -130,7 +131,7 @@ class _c_courseState extends State<c_course> {
                   ),
                 ),
               ),
-              SizedBox(
+              const SizedBox(
                 height: 15,
               ),
               GestureDetector(
@@ -140,7 +141,7 @@ class _c_courseState extends State<c_course> {
                       MaterialPageRoute(
                           builder: (context) => c_practice(l_id: widget.id)));
                 },
-                child: Container(
+                child: SizedBox(
                   height: 100,
                   width: MediaQuery.of(context).size.width,
                   // color: Colors.blue,
@@ -152,11 +153,11 @@ class _c_courseState extends State<c_course> {
                         width: MediaQuery.of(context).size.width - 220,
                         decoration: BoxDecoration(
                             borderRadius: BorderRadius.circular(10),
-                            color: Color.fromARGB(215, 246, 125, 117)),
+                            color: const Color.fromARGB(215, 246, 125, 117)),
                         child: Row(
                           mainAxisAlignment: MainAxisAlignment.spaceAround,
                           children: [
-                            Text(
+                            const Text(
                               "Practice",
                               style: TextStyle(
                                   fontWeight: FontWeight.bold, fontSize: 25),
@@ -184,7 +185,7 @@ class _c_courseState extends State<c_course> {
                           width: MediaQuery.of(context).size.width - 220,
                           decoration: BoxDecoration(
                               borderRadius: BorderRadius.circular(10),
-                              color: Color.fromARGB(215, 246, 125, 117)),
+                              color: const Color.fromARGB(215, 246, 125, 117)),
                           child: Row(
                             mainAxisAlignment: MainAxisAlignment.spaceAround,
                             children: [
@@ -196,7 +197,7 @@ class _c_courseState extends State<c_course> {
                                   width: 50,
                                 ),
                               ),
-                              Text(
+                              const Text(
                                 "MCQ's",
                                 style: TextStyle(
                                     fontWeight: FontWeight.bold, fontSize: 25),
@@ -209,7 +210,7 @@ class _c_courseState extends State<c_course> {
                   ),
                 ),
               ),
-              SizedBox(
+              const SizedBox(
                 height: 15,
               ),
               GestureDetector(
@@ -225,11 +226,11 @@ class _c_courseState extends State<c_course> {
                   width: MediaQuery.of(context).size.width - 220,
                   decoration: BoxDecoration(
                       borderRadius: BorderRadius.circular(10),
-                      color: Color.fromARGB(215, 246, 125, 117)),
+                      color: const Color.fromARGB(215, 246, 125, 117)),
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.spaceAround,
                     children: [
-                      Text(
+                      const Text(
                         "Exam",
                         style: TextStyle(
                             fontWeight: FontWeight.bold, fontSize: 25),

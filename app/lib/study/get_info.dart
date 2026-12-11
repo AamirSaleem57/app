@@ -17,70 +17,70 @@ class _get_infoState extends State<get_info> {
       body: SingleChildScrollView(
         child: Column(
           children: [
-            Container(
+            SizedBox(
               height: 250,
               width: MediaQuery.of(context).size.width,
               // color: Colors.amber,
               child: Image.network(
                   "https://cdn-icons-png.flaticon.com/512/2278/2278931.png"),
             ),
-            SizedBox(
+            const SizedBox(
               height: 15,
             ),
-            Text(
+            const Text(
               "Write Your Information",
               style: TextStyle(
                   color: Color.fromARGB(234, 250, 92, 81),
                   fontWeight: FontWeight.bold,
                   fontSize: 20),
             ),
-            SizedBox(
+            const SizedBox(
               height: 15,
             ),
             Container(
-              margin: EdgeInsets.symmetric(horizontal: 25),
-              padding: EdgeInsets.only(left: 10),
+              margin: const EdgeInsets.symmetric(horizontal: 25),
+              padding: const EdgeInsets.only(left: 10),
               decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(15),
-                  color: Color.fromARGB(234, 250, 92, 81)),
+                  color: const Color.fromARGB(234, 250, 92, 81)),
               child: TextFormField(
                 // controller: name,
                 keyboardType: TextInputType.name,
-                decoration: InputDecoration(
+                decoration: const InputDecoration(
                     hintText: "Enter Your Name",
                     hintStyle: TextStyle(color: Colors.white),
                     border: InputBorder.none),
               ),
             ),
-            SizedBox(
+            const SizedBox(
               height: 15,
             ),
             Container(
-              margin: EdgeInsets.symmetric(horizontal: 25),
-              padding: EdgeInsets.only(left: 10),
+              margin: const EdgeInsets.symmetric(horizontal: 25),
+              padding: const EdgeInsets.only(left: 10),
               decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(15),
-                  color: Color.fromARGB(234, 250, 92, 81)),
+                  color: const Color.fromARGB(234, 250, 92, 81)),
               child: TextFormField(
                 // controller: name,
                 keyboardType: TextInputType.name,
-                decoration: InputDecoration(
+                decoration: const InputDecoration(
                     hintText: "Enter Your Class",
                     hintStyle: TextStyle(color: Colors.white),
                     border: InputBorder.none),
               ),
             ),
-            SizedBox(
+            const SizedBox(
               height: 20,
             ),
             Container(
               height: 50,
-              padding: EdgeInsets.symmetric(horizontal: 20),
+              padding: const EdgeInsets.symmetric(horizontal: 20),
               width: 150,
               decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(10),
-                  color: Color.fromARGB(234, 250, 92, 81)),
-              child: Center(
+                  color: const Color.fromARGB(234, 250, 92, 81)),
+              child: const Center(
                 child: Text(
                   "Registered",
                   style: TextStyle(
